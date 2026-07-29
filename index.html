@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fix A Dent | Mobile Paintless Dent Repair — LA & Orange County</title>
+<meta name="description" content="Fix A Dent is LA County and Orange County's go-to mobile paintless dent repair shop. We come to you. Text us for a same-day quote.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --charcoal:#191919;
+    --charcoal-2:#242424;
+    --steel:#2f3640;
+    --off-white:#f6f4ef;
+    --paper:#ffffff;
+    --action:#e0501f;
+    --action-dark:#b83e15;
+    --line:#e5e1d8;
+    --text-dim:#6b6b6b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',sans-serif;
+    color:var(--charcoal);
+    background:var(--off-white);
+    line-height:1.5;
+  }
+  h1,h2,h3,.display{
+    font-family:'Barlow Condensed',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.02em;
+    line-height:1.05;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    background:var(--action);color:#fff;font-weight:700;
+    font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.06em;
+    padding:14px 28px;border-radius:4px;border:none;cursor:pointer;font-size:16px;
+    transition:background .2s ease, transform .15s ease;
+    box-shadow:0 4px 0 var(--action-dark);
+  }
+  .btn:hover{background:#ee5a24;transform:translateY(-1px);}
+  .btn:active{transform:translateY(2px);box-shadow:0 2px 0 var(--action-dark);}
+  .btn-outline{
+    background:transparent;color:#fff;border:2px solid rgba(255,255,255,0.7);
+    box-shadow:none;padding:12px 26px;
+  }
+  .btn-outline:hover{background:rgba(255,255,255,0.1);}
+
+  /* ---- topbar ---- */
+  .topbar{background:var(--charcoal);color:#fff;font-size:14px;}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:44px;}
+  .topbar-links{display:flex;gap:24px;}
+  .topbar-links a{opacity:.85;}
+  .topbar-links a:hover{opacity:1;color:var(--action);}
+  .topbar-phone{font-weight:600;letter-spacing:.03em;}
+
+  /* ---- nav / hero ---- */
+  header.hero{
+    background:linear-gradient(135deg,var(--charcoal) 0%,var(--steel) 100%);
+    color:#fff;position:relative;overflow:hidden;
+  }
+  nav.mainnav{padding:20px 0;}
+  nav.mainnav .wrap{display:flex;align-items:center;justify-content:space-between;}
+  .logo{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:26px;letter-spacing:.03em;text-transform:uppercase;}
+  .logo span{color:var(--action);}
+  .nav-links{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500;}
+  .nav-links a:hover{color:var(--action);}
+  .badge-pill{
+    display:inline-block;background:rgba(224,80,31,0.15);border:1px solid rgba(224,80,31,.5);
+    color:#ff8a5c;font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+    padding:6px 14px;border-radius:999px;margin-bottom:20px;font-weight:600;
+  }
+  .hero-inner{
+    padding:64px 0 88px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;
+  }
+  .hero h1{font-size:clamp(40px,6vw,68px);margin-bottom:18px;}
+  .hero h1 em{font-style:normal;color:var(--action);}
+  .hero-sub{font-size:19px;color:#d8d8d8;max-width:480px;margin-bottom:28px;}
+  .stat-row{display:flex;gap:32px;margin:32px 0;flex-wrap:wrap;}
+  .stat{}
+  .stat .num{font-family:'Barlow Condensed',sans-serif;font-size:34px;font-weight:700;color:var(--action);}
+  .stat .lbl{font-size:13px;color:#bdbdbd;text-transform:uppercase;letter-spacing:.05em;}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px;}
+  .hero-visual{
+    background:var(--paper);border-radius:8px;aspect-ratio:4/5;
+    display:flex;align-items:center;justify-content:center;color:var(--text-dim);
+    border:2px dashed var(--line);position:relative;
+  }
+  .hero-visual::before{
+    content:"Photo placeholder — swap in a mobile PDR tech / before-after shot";
+    font-family:'Inter',sans-serif;font-size:13px;text-align:center;padding:20px;color:#9a9a9a;
+  }
+  .trust-strip{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .trust-strip .wrap{
+    display:flex;justify-content:space-between;padding:18px 24px;flex-wrap:wrap;gap:14px;
+    font-size:14px;font-weight:600;color:var(--steel);
+  }
+  .trust-strip .wrap span{white-space:nowrap;}
+
+  /* ---- how it works ---- */
+  section{padding:80px 0;}
+  .section-head{text-align:center;max-width:640px;margin:0 auto 52px;}
+  .eyebrow{
+    color:var(--action);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;margin-bottom:10px;
+  }
+  .section-head h2{font-size:clamp(28px,4vw,42px);}
+  .section-head p{color:var(--text-dim);font-size:17px;margin-top:12px;}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;}
+  .step-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:32px 26px;position:relative;
+  }
+  .step-num{
+    font-family:'Barlow Condensed',sans-serif;font-size:52px;font-weight:800;color:var(--line);
+    line-height:1;margin-bottom:14px;
+  }
+  .step-card h3{font-size:23px;margin-bottom:10px;}
+  .step-card p{color:var(--text-dim);font-size:15px;}
+  .step-card a.textlink{color:var(--action);font-weight:600;}
+
+  .cta-band{
+    background:var(--charcoal);color:#fff;border-radius:10px;padding:40px;
+    display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:56px;flex-wrap:wrap;
+  }
+  .cta-band h3{font-size:26px;}
+  .cta-band p{color:#c9c9c9;font-size:15px;margin-top:4px;}
+
+  /* ---- why choose ---- */
+  .why{background:var(--paper);}
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+  .why-copy p{margin-bottom:16px;font-size:16px;color:#3a3a3a;}
+  .why-copy strong{color:var(--action);}
+  .callout{
+    border-left:4px solid var(--action);background:var(--off-white);padding:18px 20px;border-radius:4px;
+    font-size:15px;margin:24px 0;
+  }
+  .why-visual{
+    display:grid;grid-template-columns:1fr 1fr;gap:14px;
+  }
+  .ph{
+    background:var(--off-white);border:2px dashed var(--line);border-radius:8px;
+    aspect-ratio:1;display:flex;align-items:center;justify-content:center;
+    font-size:12px;color:#9a9a9a;text-align:center;padding:10px;
+  }
+
+  /* ---- process ---- */
+  .process{text-align:center;}
+  .video-frame{
+    max-width:820px;margin:0 auto;background:#000;border-radius:8px;aspect-ratio:16/9;
+    position:relative;overflow:hidden;
+  }
+  .video-frame iframe{width:100%;height:100%;border:0;display:block;}
+
+  /* ---- our work ---- */
+  .work-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;}
+  .work-grid .ph{aspect-ratio:1;}
+
+  /* ---- reviews ---- */
+  .reviews{background:var(--paper);}
+  .review-count{text-align:center;margin-bottom:44px;}
+  .review-count .big{font-family:'Barlow Condensed',sans-serif;font-size:56px;font-weight:800;color:var(--action);}
+  .review-count .stars{color:#f5a623;font-size:20px;letter-spacing:2px;margin:6px 0;}
+  .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .review-card{
+    background:var(--off-white);border-radius:8px;padding:28px 24px;border:1px solid var(--line);
+  }
+  .review-card .stars{color:#f5a623;margin-bottom:14px;letter-spacing:2px;}
+  .review-card p{font-size:15px;color:#3a3a3a;margin-bottom:16px;}
+  .review-card .who{font-weight:700;font-size:14px;font-family:'Barlow Condensed',sans-serif;letter-spacing:.03em;text-transform:uppercase;}
+  .social-row{display:flex;justify-content:center;gap:20px;margin-top:44px;}
+  .social-row a{
+    display:flex;align-items:center;justify-content:center;width:48px;height:48px;
+    background:var(--charcoal);border-radius:50%;color:#fff;font-weight:700;font-size:14px;
+  }
+  .social-row a:hover{background:var(--action);}
+
+  /* ---- promos ---- */
+  .promos{background:var(--charcoal);color:#fff;}
+  .promos .section-head p{color:#c9c9c9;}
+  .promo-rules{
+    max-width:640px;margin:0 auto 44px;background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:26px 28px;
+  }
+  .promo-rules h4{font-family:'Barlow Condensed',sans-serif;font-size:18px;letter-spacing:.04em;margin-bottom:14px;}
+  .promo-rules ul{list-style:none;}
+  .promo-rules li{font-size:14px;color:#d6d6d6;margin-bottom:8px;padding-left:18px;position:relative;}
+  .promo-rules li::before{content:"—";position:absolute;left:0;color:var(--action);}
+  .promo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+  .promo-card{
+    background:#fff;color:var(--charcoal);border-radius:8px;padding:22px 18px;text-align:center;
+    border:2px solid var(--action);
+  }
+  .promo-card .off{font-family:'Barlow Condensed',sans-serif;font-size:30px;font-weight:800;color:var(--action);}
+  .promo-card .desc{font-size:13px;color:var(--text-dim);margin-top:4px;}
+
+  /* ---- final cta ---- */
+  .final-cta{
+    background:linear-gradient(135deg,var(--action) 0%, var(--action-dark) 100%);
+    color:#fff;text-align:center;
+  }
+  .final-cta h2{font-size:clamp(30px,5vw,50px);margin-bottom:16px;}
+  .final-cta p{font-size:18px;margin-bottom:32px;opacity:.95;}
+  .final-cta .btn{background:#fff;color:var(--action-dark);box-shadow:0 4px 0 rgba(0,0,0,.2);}
+  .final-cta .btn:hover{background:#f4f4f4;}
+
+  /* ---- footer ---- */
+  footer{background:var(--charcoal-2);color:#aaa;padding:36px 0;font-size:14px;}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;}
+  footer a:hover{color:#fff;}
+
+  /* ---- sticky mobile cta ---- */
+  .sticky-cta{
+    position:fixed;bottom:0;left:0;right:0;background:var(--charcoal);
+    display:none;padding:12px 16px;z-index:50;box-shadow:0 -4px 16px rgba(0,0,0,.25);
+    gap:10px;
+  }
+  .sticky-cta a{flex:1;text-align:center;}
+
+  @media (max-width:860px){
+    .hero-inner{grid-template-columns:1fr;padding-bottom:56px;}
+    .hero-visual{order:-1;aspect-ratio:16/9;}
+    .steps{grid-template-columns:1fr;}
+    .why-grid{grid-template-columns:1fr;}
+    .review-grid{grid-template-columns:1fr;}
+    .work-grid{grid-template-columns:repeat(3,1fr);}
+    .promo-grid{grid-template-columns:repeat(2,1fr);}
+    .nav-links{display:none;}
+    .topbar-links{display:none;}
+    .sticky-cta{display:flex;}
+    body{padding-bottom:70px;}
+    .cta-band{flex-direction:column;text-align:center;}
+    footer .wrap{flex-direction:column;text-align:center;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar-links">
+      <a href="#work">Our Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#promos">Promos</a>
+    </div>
+    <div class="topbar-phone">📞 <a href="tel:+15624402437">(562) 440-2437</a></div>
+  </div>
+</div>
+
+<header class="hero">
+  <nav class="mainnav">
+    <div class="wrap">
+      <div class="logo">Fix A <span>Dent</span></div>
+      <div class="nav-links">
+        <a href="#work">Our Work</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#promos">Promos</a>
+        <a class="btn" href="sms:+15624402437" style="padding:10px 20px;font-size:14px;">Text Us Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrap hero-inner">
+    <div>
+      <div class="badge-pill">We Come To You — 100% Mobile Service</div>
+      <h1>Mobile Paintless <em>Dent Repair</em></h1>
+      <p class="hero-sub">Convenient, fast & reliable service. Get a same-day quote and schedule an appointment quickly — proudly serving LA County & Orange County.</p>
+
+      <div class="stat-row">
+        <div class="stat"><div class="num">750+</div><div class="lbl">5★ Yelp Reviews</div></div>
+        <div class="stat"><div class="num">20+ yrs</div><div class="lbl">Experience</div></div>
+        <div class="stat"><div class="num">Same Day</div><div class="lbl">Quotes</div></div>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn" href="sms:+15624402437">Text Us Now</a>
+        <a class="btn btn-outline" href="tel:+15624402437">Call (562) 440-2437</a>
+      </div>
+    </div>
+    <div class="hero-visual"></div>
+  </div>
+</header>
+
+<div class="trust-strip">
+  <div class="wrap">
+    <span>✔ Most Trusted PDR Company in LA &amp; OC</span>
+    <span>✔ 750+ Five Star Yelp Reviews</span>
+    <span>✔ Leased Car Dent Removal Experts</span>
+  </div>
+</div>
+
+<section id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">How It Works</div>
+      <h2>Get Your Quote in 3 Easy Steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <h3>Text Us Photos</h3>
+        <p>Text <a class="textlink" href="sms:+15624402437">(562) 440-2437</a> with images of your vehicle's dents. We need to assess the damage visually to provide an accurate quote.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <h3>Get a Same-Day Quote</h3>
+        <p>Our team is here to serve you quickly. We provide same-day quotes during regular business hours.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <h3>We Come To You</h3>
+        <p>Schedule your appointment — no need to rent a car. We're 100% mobile-based, so we come to you.</p>
+      </div>
+    </div>
+
+    <div class="cta-band">
+      <div>
+        <h3>Ready for a same-day quote?</h3>
+        <p>Text (562) 440-2437 with a few photos of the damage.</p>
+      </div>
+      <a class="btn" href="sms:+15624402437">Text Us Now</a>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Why Fix A Dent</div>
+      <h2>Why Choose Fix A Dent?</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-copy">
+        <p>With over <strong>20 years of dent repair experience</strong>, the Fix A Dent team is LA County &amp; Orange County's most trusted mobile dent repair company.</p>
+        <p>We have over <strong>700 Five Star Yelp Reviews</strong>. We take pride in our high quality work &amp; excellent customer service.</p>
+        <div class="callout"><strong>Leased Car Dent Removal Experts</strong> — have a leased car you need to return soon? We're highly experienced with leased car dent removals.</div>
+        <p>Save your valuable time by letting us come to you. With our mobile service, you don't have to leave your car in the shop for days.</p>
+        <p>Our highly skilled technicians are dispatched to your home or office as needed, taking every precaution to keep you and our team safe.</p>
+        <p>Our competitive pricing model is designed to save you time &amp; money. Get a quote today.</p>
+        <a class="btn" href="sms:+15624402437">Get My Quote</a>
+      </div>
+      <div class="why-visual">
+        <div class="ph">Technician at work — photo</div>
+        <div class="ph">Mobile service van — photo</div>
+        <div class="ph">Before/after dent — photo</div>
+        <div class="ph">Tools close-up — photo</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">See It In Action</div>
+      <h2>Our Process</h2>
+    </div>
+    <div class="video-frame">
+      <iframe src="https://www.youtube.com/embed/8Ro0615IG4Y?start=1&wmode=opaque" title="Fix A Dent Process" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Portfolio</div>
+      <h2>Our Work</h2>
+      <p>A sample of recent repairs — swap these placeholders for your own before/after photos.</p>
+    </div>
+    <div class="work-grid">
+      <div class="ph">Photo</div>
+      <div class="ph">Photo</div>
+      <div class="ph">Photo</div>
+      <div class="ph">Photo</div>
+      <div class="ph">Photo</div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="reviews">
+  <div class="wrap">
+    <div class="review-count">
+      <div class="eyebrow">Customer Love</div>
+      <div class="big">750+ Reviews</div>
+      <div class="stars">★★★★★</div>
+      <p style="color:var(--text-dim);">on Yelp</p>
+    </div>
+    <div class="review-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"I recommend using their service. Sharif was quick to schedule me in and responsive to all my questions. The tech David did a great job — you can't even tell there was a dent. Thanks guys!"</p>
+        <div class="who">M. H. — Long Beach, CA</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"These guys are on top of it. The technician was here right at the appointment time and had the repair done in under half an hour. Well done — I'll definitely be using them again."</p>
+        <div class="who">Chris L. — Santa Ana, CA</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Highly recommend Fix A Dent for any dent damage! Huge thanks to Sharif for arranging the appointment and the technician for working wonders on my roof dents — super professional and thorough."</p>
+        <div class="who">Austin B. — Burbank, CA</div>
+      </div>
+    </div>
+    <div class="social-row">
+      <a href="https://www.yelp.com/biz/fix-a-dent-downey-7" title="Yelp" target="_blank" rel="noopener">Y</a>
+      <a href="https://www.facebook.com/Fixadentnow/" title="Facebook" target="_blank" rel="noopener">f</a>
+      <a href="https://www.instagram.com/fixadentnow/?hl=en" title="Instagram" target="_blank" rel="noopener">IG</a>
+    </div>
+  </div>
+</section>
+
+<section id="promos" class="promos">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Limited Time</div>
+      <h2>Current Promos</h2>
+    </div>
+    <div class="promo-rules">
+      <h4>How to redeem a promotional offer</h4>
+      <ul>
+        <li>Screenshot the promo and attach it to your text message when requesting a quote.</li>
+        <li>You must mention the promo before scheduling your appointment.</li>
+        <li>Only one promotion may be applied per scheduled appointment.</li>
+      </ul>
+    </div>
+    <div class="promo-grid">
+      <div class="promo-card"><div class="off">Promo 1</div><div class="desc">Add your offer details</div></div>
+      <div class="promo-card"><div class="off">Promo 2</div><div class="desc">Add your offer details</div></div>
+      <div class="promo-card"><div class="off">Promo 3</div><div class="desc">Add your offer details</div></div>
+      <div class="promo-card"><div class="off">Promo 4</div><div class="desc">Add your offer details</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="wrap">
+    <h2>Get Your Quote Today!</h2>
+    <p>Text a photo of the damage to (562) 440-2437 and we'll take it from there.</p>
+    <a class="btn" href="sms:+15624402437">Text Us Now</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Fix A Dent. All rights reserved.</div>
+    <div><a href="tel:+15624402437">(562) 440-2437</a> &nbsp;•&nbsp; <a href="https://fixadentnow.com/">fixadentnow.com</a></div>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a class="btn" href="sms:+15624402437">Text Us</a>
+  <a class="btn btn-outline" style="color:#fff;border-color:#fff;" href="tel:+15624402437">Call Now</a>
+</div>
+
+</body>
+</html>
